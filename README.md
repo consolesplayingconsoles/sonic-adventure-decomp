@@ -2,6 +2,10 @@
 
 ![decomp progress](badges/progress.svg?p=48.5&b=9.2&a=0&s=0)
 
+**This is not an active decomp. Sonic Adventure has a complete matching decompilation: [reshaped/sonic-adventure](https://github.com/reshaped/sonic-adventure), which rebuilds the whole game, the Katana SDK code it links included, from source.**
+
+It was built with an earlier version of [dc-decomp-kickoff](https://github.com/consolesplayingconsoles/dc-decomp-kickoff); to start your own Dreamcast decomp project, use that repository, which holds the latest version.
+
 **Explore this decomp project with [Shuriken Explorer](https://consolesplayingconsoles.github.io/dc-shuriken-explorer/) and see the game's models, skeletons, animations, textures, images, sounds, text and side-by-side C and assembly code directly in your browser.**
 
 A matching decompilation of the Dreamcast **Sonic Adventure**, in progress. It rebuilds the game's executable byte for byte.
